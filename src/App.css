@@ -1,0 +1,168 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes blink {
+  0%, 50% {
+    opacity: 1;
+  }
+  51%, 100% {
+    opacity: 0;
+  }
+}
+
+/* Custom styles for the interview assistant */
+.interview-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.candidate-card {
+  margin-bottom: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.score-display {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 16px 0;
+}
+
+.score-excellent {
+  background: linear-gradient(135deg, #52c41a, #73d13d);
+  color: white;
+}
+
+.score-good {
+  background: linear-gradient(135deg, #faad14, #ffc53d);
+  color: white;
+}
+
+.score-fair {
+  background: linear-gradient(135deg, #ff7875, #ff9c9c);
+  color: white;
+}
+
+.score-poor {
+  background: linear-gradient(135deg, #ff4d4f, #ff7875);
+  color: white;
+}
+
+.timer-display {
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  padding: 12px;
+  border-radius: 6px;
+  margin: 8px 0;
+}
+
+.timer-normal {
+  background: #e6f7ff;
+  color: #1890ff;
+  border: 1px solid #91d5ff;
+}
+
+.timer-warning {
+  background: #fff7e6;
+  color: #fa8c16;
+  border: 1px solid #ffd591;
+}
+
+.timer-danger {
+  background: #fff2f0;
+  color: #ff4d4f;
+  border: 1px solid #ffccc7;
+}
+
+.question-card {
+  border-left: 4px solid #1890ff;
+  background: #fafafa;
+  padding: 16px;
+  margin: 16px 0;
+  border-radius: 6px;
+}
+
+.answer-textarea {
+  min-height: 120px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.progress-container {
+  margin: 16px 0;
+}
+
+.difficulty-tag {
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .interview-container {
+    padding: 10px;
+  }
+  
+  .candidate-card {
+    margin-bottom: 12px;
+  }
+  
+  .score-display {
+    font-size: 20px;
+    padding: 16px;
+  }
+}
+
+/* Animation for typing indicator */
+.typing-indicator {
+  display: inline-block;
+}
+
+.typing-indicator span {
+  animation: blink 1s infinite;
+}
+
+.typing-indicator span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typing-indicator span:nth-child(3) {
+  animation-delay: 0.4s;
+}
